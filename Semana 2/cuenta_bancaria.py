@@ -16,19 +16,19 @@ class CuentaBancaria:
     def depositar(self, monto):
         if monto > 0:
             self._saldo += monto
-            print(f"✅ Se han depositado ${monto:.2f}. Nuevo saldo: ${self._saldo:.2f}")
+            print(f"Se han depositado ${monto:.2f}. Nuevo saldo: ${self._saldo:.2f}")
         else:
-            print("⚠️ El monto a depositar debe ser mayor a cero.")
+            print("El monto a depositar debe ser mayor a cero.")
 
     # Método 2: Retirar dinero de la cuenta
     def retirar(self, monto):
         if 0 < monto <= self._saldo:
             self._saldo -= monto
-            print(f"💸 Se han retirado ${monto:.2f}. Nuevo saldo: ${self._saldo:.2f}")
+            print(f"Se han retirado ${monto:.2f}. Nuevo saldo: ${self._saldo:.2f}")
         elif monto > self._saldo:
-            print("⚠️ Fondos insuficientes para realizar este retiro.")
+            print("Fondos insuficientes para realizar este retiro.")
         else:
-            print("⚠️ El monto a retirar debe ser mayor a cero.")
+            print("El monto a retirar debe ser mayor a cero.")
 
     # Método extra opcional para mostrar información (ayuda a visualizar los objetos)
     def mostrar_info(self):
