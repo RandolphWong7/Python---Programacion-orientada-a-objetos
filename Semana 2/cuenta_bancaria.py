@@ -45,7 +45,7 @@ if __name__ == "__main__":
     cuenta_ahorros = CuentaBancaria("Randolph Wong", "1020304050", 500.00)
     
     # Creación del Objeto 2
-    cuenta_corriente = CuentaBancaria("María López", "9876543210", 1200.50)
+    cuenta_corriente = CuentaBancaria("Deysi Quinto", "9876543210", 1200.50)
 
     # Uso de los métodos con el Objeto 1
     cuenta_ahorros.mostrar_info()
